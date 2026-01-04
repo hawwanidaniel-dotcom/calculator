@@ -1,0 +1,28 @@
+body {background: #eee;font-family: Arial, sans-serif;}
+.calculator {width: 260px;
+margin: 100px auto;
+background: #222;
+padding: 15px;
+border-radius: 10px;
+}
+#display {width: 100%;
+height: 50px;
+font-size: 22px;
+text-align: right;
+margin-bottom: 10px;
+padding-right: 10px;
+}
+.buttons {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 8px;
+}
+button {
+height: 45px;
+font-size: 18px;
+cursor: pointer;
+}
+.zero {
+grid-column: span 2;
+}
+
